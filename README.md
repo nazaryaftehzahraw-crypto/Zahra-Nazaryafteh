@@ -4,7 +4,6 @@
 
 🔬 Research Interests
 - Developmental Genetics
-- Embryology
 - Bioinformatics
 - Gene Regulatory Networks
 
